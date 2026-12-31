@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MT5 Simplified Guide | XM &amp; CMS Prime Setup + Complete Beginner Tutorial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <div class="ambient-glow glow-blue"></div>
+    <div class="ambient-glow glow-green"></div>
+
+    <!-- Clean Minimal Top HUD -->
+    <header class="hud-top">
+      <div class="hud-brand">
+        <span class="dot dot-blue"></span>
+        <span class="dot dot-red"></span>
+        <span class="dot dot-yellow"></span>
+        <span class="dot dot-green"></span>
+        <span class="brand-text">MT5 SIMPLIFIED GUIDE</span>
+        <span class="hud-divider">/</span>
+        <span id="hudSection" class="hud-section">BASICS</span>
+      </div>
+      <div class="hud-meta">
+        <span id="hudPill" class="caption-pill hidden">XM • CMS PRIME</span>
+        <span id="hudCounter" class="slide-counter">01 / 16</span>
+      </div>
+    </header>
+
+    <!-- 16:9 Widescreen Presentation Stage -->
+    <main class="stage-wrapper">
+      <div id="stage" class="stage" role="region" aria-label="MT5 Guide Presentation Stage">
+        <div id="slideContainer" class="slide-container"></div>
+      </div>
+    </main>
+
+    <!-- Bottom Controls Bar -->
+    <footer class="hud-bottom">
+      <div class="progress-track">
+        <div id="progressBar" class="progress-fill"></div>
+      </div>
+      <div class="controls-row">
+        <div class="controls-left">
+          <button id="btnPrev" class="ctrl-btn" title="Previous Slide (←)">← Prev</button>
+          <button id="btnNext" class="ctrl-btn ctrl-primary" title="Next Slide (Space / →)">Next →</button>
+          <button id="btnReplay" class="ctrl-btn" title="Replay Animation (R)">↻ Replay</button>
+        </div>
+        <div class="controls-center">
+          <span id="stepStatus" class="step-status">Slide 1 of 16</span>
+        </div>
+        <div class="controls-right">
+          <button id="btnNotes" class="ctrl-btn" title="Hinglish Notes (N)">🎙 Notes</button>
+          <button id="btnAuto" class="ctrl-btn" title="Auto-Play Mode (P)">▶ Auto</button>
+          <button id="btnGrid" class="ctrl-btn" title="Slide Grid (G)">⊞ Grid</button>
+          <button id="btnFull" class="ctrl-btn" title="Fullscreen (F)">⛶ Full</button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Hinglish Voiceover Notes Drawer -->
+    <aside id="notesDrawer" class="notes-drawer hidden" aria-label="Hinglish Notes">
+      <div class="notes-header">
+        <span>🎙 Simple Hinglish Explanation</span>
+        <button id="btnCloseNotes" class="close-btn">✕</button>
+      </div>
+      <div id="notesBody" class="notes-body"></div>
+    </aside>
+
+    <!-- Slide Overview Grid -->
+    <div id="gridModal" class="grid-modal hidden" role="dialog" aria-label="All 16 Slides">
+      <div class="grid-header">
+        <h2>MT5 Simplified Guide — All 16 Slides</h2>
+        <button id="btnCloseGrid" class="close-btn">✕</button>
+      </div>
+      <div id="gridBody" class="grid-body"></div>
+    </div>
+  </div>
+
+  <script src="charts.js"></script>
+  <script src="slides.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
